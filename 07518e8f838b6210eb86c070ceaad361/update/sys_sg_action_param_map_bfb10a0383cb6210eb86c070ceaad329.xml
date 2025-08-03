@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_action_param_map">
+    <sys_sg_action_param_map action="INSERT_OR_UPDATE">
+        <button display_value="New Button (Incident)">bfb10a0383cb6210eb86c070ceaad320</button>
+        <item_parameter display_value="Incident assigned_to">7fb10a0383cb6210eb86c070ceaad31d</item_parameter>
+        <sys_class_name>sys_sg_action_param_map</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-03 17:07:00</sys_created_on>
+        <sys_id>bfb10a0383cb6210eb86c070ceaad329</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>7fb10a0383cb6210eb86c070ceaad31d</sys_name>
+        <sys_package display_value="event" source="x_842127_event">07518e8f838b6210eb86c070ceaad361</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="event">07518e8f838b6210eb86c070ceaad361</sys_scope>
+        <sys_update_name>sys_sg_action_param_map_bfb10a0383cb6210eb86c070ceaad329</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-03 17:07:00</sys_updated_on>
+        <ui_parameter display_value="Assigned to">ffb10a0383cb6210eb86c070ceaad323</ui_parameter>
+    </sys_sg_action_param_map>
+</record_update>
